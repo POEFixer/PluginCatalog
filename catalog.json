@@ -1,7 +1,7 @@
 {
   "schema": 1,
-  "generated": "2026-11-27T08:30:39Z",
-  "source_commit": "f5c0ce0075ac5d358ae1d0cfcfb0c66b05e1061b",
+  "generated": "2026-12-01T12:31:13Z",
+  "source_commit": "8442db6f52a61ec461e37f753fd655e53ee404b5",
   "plugins": [
     {
       "id": "AmanamuVoidAlert",
@@ -123,19 +123,21 @@
     {
       "id": "FarmCounter",
       "name": "Farm Counter",
-      "version": "1.0.5",
+      "version": "1.0.6",
       "author": "POEFixer",
       "description": "Records your map runs: loot value, map time, kills, gold and XP per hour, with run history and statistics per map type.",
       "repo": "POEFixer/FarmCounter",
-      "tag": "v1.0.5",
-      "url": "https://github.com/POEFixer/FarmCounter/releases/download/v1.0.5/FarmCounter.zip",
-      "sha256": "6180965f98df767c23b5f0f4607cc11743b85b4df230b10bed834632da690c30",
-      "size": 1118603,
+      "tag": "v1.0.6",
+      "url": "https://github.com/POEFixer/FarmCounter/releases/download/v1.0.6/FarmCounter.zip",
+      "sha256": "a95f37914cd6a0f2f4c47cbe6e039f3a4e7ed959a4414d6253928049b357370d",
+      "size": 1121650,
       "sdk_version": 6,
       "imgui_version_num": 19300,
       "min_host_version": 366,
       "changes": [
-        "Knows the zones added by game update 0.5.5f: its zone list follows the game's."
+        "Statistics: \"Delete all archived\" says why it is off while nothing is archived yet (the archive holds only the runs of sessions closed with \"New session\"): a note under the button and a tip on it. With an archive, its tip says what it deletes.",
+        "Statistics: the question that confirms a delete appears where it was asked, on the run's line under \"Run details\" for \"Delete run\" and under the buttons in the sidebar for a session or the whole archive, instead of one line at the top of the tab that was easy to miss.",
+        "Choosing another run drops a delete question about the previous one."
       ],
       "legacy_folders": []
     },
