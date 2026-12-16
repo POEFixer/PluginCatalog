@@ -1,7 +1,7 @@
 {
   "schema": 1,
-  "generated": "2026-12-16T06:07:04Z",
-  "source_commit": "31c3b111e16465768ec01d327f9a37e99b37e5cf",
+  "generated": "2026-12-16T12:58:39Z",
+  "source_commit": "a05a5365bdcf6017e0b9c081ca176642cd3cf79e",
   "plugins": [
     {
       "id": "AmanamuVoidAlert",
@@ -312,19 +312,21 @@
     {
       "id": "RitualHelper",
       "name": "Ritual Helper",
-      "version": "1.6.3",
+      "version": "1.6.4",
       "author": "Omer Faruk ARPA, POEFixer",
       "description": "Highlights the Ritual rewards you want in the Favours window, shows their prices and defers them all with one click.",
       "repo": "POEFixer/RitualHelper",
-      "tag": "v1.6.3",
-      "url": "https://github.com/POEFixer/RitualHelper/releases/download/v1.6.3/RitualHelper.zip",
-      "sha256": "5d679355ddb8db464ad40b54361cb852f679deed4b54e17ed9a9753b5a45b783",
-      "size": 463824,
+      "tag": "v1.6.4",
+      "url": "https://github.com/POEFixer/RitualHelper/releases/download/v1.6.4/RitualHelper.zip",
+      "sha256": "804f70b7eae43a9960966a2259ab49fa14a67af414aeec5c4eb2c17c4a49f2db",
+      "size": 467043,
       "sdk_version": 6,
       "imgui_version_num": 19300,
       "min_host_version": 364,
       "changes": [
-        "Built with the current plugin SDK headers (desktop 398: Path of Exile 2 1.0). Nothing changes in what the plugin does."
+        "Fixed \"Favours window found, but its buttons were not recognised\": some Favours windows hide the button under the reward grid until defer mode is on (the hourglass shows a padlock there). DEFER now switches defer mode on by itself in such a window and defers the rewards as usual.",
+        "The button under the reward grid is recognised by its game name in every game language: since Path of Exile 2 1.0 its text sits in a label inside the button, so it no longer has to be guessed by its place.",
+        "The discovery dump shows the button's label, and also a button the game hides."
       ],
       "legacy_folders": []
     },
