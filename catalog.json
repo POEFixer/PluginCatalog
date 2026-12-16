@@ -1,7 +1,7 @@
 {
   "schema": 1,
-  "generated": "2026-12-16T12:58:39Z",
-  "source_commit": "a05a5365bdcf6017e0b9c081ca176642cd3cf79e",
+  "generated": "2026-12-16T15:44:03Z",
+  "source_commit": "887c06f2549849c5b78c3d226a4d5401de924493",
   "plugins": [
     {
       "id": "AmanamuVoidAlert",
@@ -82,19 +82,19 @@
     {
       "id": "BuildPlanner",
       "name": "Build Planner",
-      "version": "1.0.6",
+      "version": "1.0.7",
       "author": "POEFixer",
       "description": "Shows a Path of Building build in the game: the next passive points on the tree, the recommended item on each equipment slot and the skills with their support gems.",
       "repo": "POEFixer/BuildPlanner",
-      "tag": "v1.0.6",
-      "url": "https://github.com/POEFixer/BuildPlanner/releases/download/v1.0.6/BuildPlanner.zip",
-      "sha256": "f981d52c2dfaf42bc79890f053f04b1160693ce12c1796b160328273ac6761d8",
-      "size": 1369359,
+      "tag": "v1.0.7",
+      "url": "https://github.com/POEFixer/BuildPlanner/releases/download/v1.0.7/BuildPlanner.zip",
+      "sha256": "2e3eabc7ddadbd1768e75898e5de414cbcfbccfb0da3555a83d4cbd022a4ad7d",
+      "size": 1414220,
       "sdk_version": 6,
       "imgui_version_num": 19300,
       "min_host_version": 366,
       "changes": [
-        "A skill gem socketed in a meta gem (Bone Cage in Cast on Critical, a curse in Blasphemy) is shown under it with the supports, and marked to add when it is not socketed yet."
+        "New: hints on the game's Gemcutting window (when you use an Uncut Support Gem). A card beside the window lists the build's supports for the skill you select there, or what each skill of the build still lacks on All Gems, and the gems the build wants are marked in the window: plus to add, arrow for another tier of one, tick for one already socketed. The card also says how to let the game itself filter that window by the build. Display tab: \"Hints on the Gemcutting window\"."
       ],
       "legacy_folders": []
     },
