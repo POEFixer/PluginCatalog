@@ -1,7 +1,7 @@
 {
   "schema": 1,
-  "generated": "2026-12-16T23:45:12Z",
-  "source_commit": "c27e2a99c0e982cb232f0b2e25fa6b68f7e67dce",
+  "generated": "2026-12-17T02:51:27Z",
+  "source_commit": "daf145dd8e27ac4dc1e5eb7ffcc0104b4f92b35f",
   "plugins": [
     {
       "id": "AmanamuVoidAlert",
@@ -120,19 +120,19 @@
     {
       "id": "FarmCounter",
       "name": "Farm Counter",
-      "version": "1.0.8",
+      "version": "1.0.9",
       "author": "POEFixer",
       "description": "Records your map runs: loot value, map time, kills, gold and XP per hour, with run history and statistics per map type.",
       "repo": "POEFixer/FarmCounter",
-      "tag": "v1.0.8",
-      "url": "https://github.com/POEFixer/FarmCounter/releases/download/v1.0.8/FarmCounter.zip",
-      "sha256": "6150586e00675dcf5933548543e35961d6400d6551c1b9b1f790b62aa911db44",
-      "size": 1124056,
+      "tag": "v1.0.9",
+      "url": "https://github.com/POEFixer/FarmCounter/releases/download/v1.0.9/FarmCounter.zip",
+      "sha256": "a117fadfce7079fee6537b45562aa5956aedeb11a62ec18ded3444ef3d3eca54",
+      "size": 1124043,
       "sdk_version": 6,
       "imgui_version_num": 19300,
       "min_host_version": 366,
       "changes": [
-        "Path of Exile 2 1.0: the zone list is regenerated from the 1.0 game data, so the new campaign areas, maps and endgame areas are recognised by name."
+        "Path of Exile 2 patch 1.0.0c: the zone list follows the game, so the maps the patch enabled or renamed are shown by their names (Cabaret, Cloister, Domicile, Ghetto, Mausoleum, Mezzanine, Plaza, Septic, Wharf and others)."
       ],
       "legacy_folders": []
     },
@@ -158,25 +158,19 @@
     {
       "id": "ForetoldRewards",
       "name": "Foretold Rewards",
-      "version": "1.0.8",
+      "version": "1.0.9",
       "author": "POEFixer",
       "description": "Shows the priced rewards the Rite of the Nameless can offer on each atlas map, so you can plan your route before you run it.",
       "repo": "POEFixer/ForetoldRewards",
-      "tag": "v1.0.8",
-      "url": "https://github.com/POEFixer/ForetoldRewards/releases/download/v1.0.8/ForetoldRewards.zip",
-      "sha256": "ff7606937f6dadf060ca3ee4e447a3f1a96f1457669cc6f350302476793f9fc0",
-      "size": 448346,
+      "tag": "v1.0.9",
+      "url": "https://github.com/POEFixer/ForetoldRewards/releases/download/v1.0.9/ForetoldRewards.zip",
+      "sha256": "16646f003eec8ece6646820d26bab4457310457a815c30da85c6983488f7a2e0",
+      "size": 448368,
       "sdk_version": 6,
       "imgui_version_num": 19300,
       "min_host_version": 366,
       "changes": [
-        "Routes follow the game's own rule for the Rite line in Path of Exile 2 1.0: a route only goes through regular maps. Recruitment Outposts, Conquerors sites, Precipice, unique maps, towers, citadels, gateways and other special maps were planned as steps the game would not let you select. The plugin now reads each map's type from the game and never plans them, in every game language.",
-        "A map that has not loaded on the atlas yet is no longer planned as a step.",
-        "When you have already picked maps in the game, a lock, Search or Find best path plans the rest of the line from your picks. Before, it planned a new full route from the map the game offers next: too long, sometimes back over a map you had picked, and with the wrong rewards. Routes that no longer start with your picks are dimmed, and a note asks you to plan again. After a pick, Ctrl+Alt locks the next map, and the window and the hover hint say so.",
-        "Find best path lists the 100 most valuable routes, best first, instead of only the routes tied for the top value (usually one to three).",
-        "A note tells when routes stop at the edge of the part of the atlas that is loaded, so you can zoom out and plan again.",
-        "The number of maps on a route no longer stays at five when the line's first read came before the game had its data.",
-        "The Performance tab shows whether the map types were read from the game."
+        "Path of Exile 2 patch 1.0.0c: the list of special map names, used while the game has not given a map's type yet, follows the patch (Precipice is now called Forge)."
       ],
       "legacy_folders": []
     },
