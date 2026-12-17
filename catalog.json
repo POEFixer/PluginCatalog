@@ -1,7 +1,7 @@
 {
   "schema": 1,
-  "generated": "2026-12-17T03:35:06Z",
-  "source_commit": "0627408b6160ff14adf309728d85952020515f48",
+  "generated": "2026-12-17T11:44:13Z",
+  "source_commit": "dd9c33b377da0047c7a893e1b7a66935f954ff65",
   "plugins": [
     {
       "id": "AmanamuVoidAlert",
@@ -234,19 +234,19 @@
     {
       "id": "NinjaPricer",
       "name": "Ninja Pricer",
-      "version": "1.0.8",
+      "version": "1.0.9",
       "author": "POEFixer",
-      "description": "Shows item prices on dropped items, in your inventory and stash, in the Ritual shop and on Runeshape rewards.",
+      "description": "Shows item prices on dropped items, in your inventory and stash, in the Ritual shop, in NPC shops and on Runeshape rewards.",
       "repo": "POEFixer/NinjaPricer",
-      "tag": "v1.0.8",
-      "url": "https://github.com/POEFixer/NinjaPricer/releases/download/v1.0.8/NinjaPricer.zip",
-      "sha256": "234dd75ff9e396e8561acf59c539f7499199e162e6a58107e141ae5fc6d054e1",
-      "size": 421122,
+      "tag": "v1.0.9",
+      "url": "https://github.com/POEFixer/NinjaPricer/releases/download/v1.0.9/NinjaPricer.zip",
+      "sha256": "7e828487c963b408a79ba586b52bf49c9f418a634f3179591b7c4645add4ab86",
+      "size": 422327,
       "sdk_version": 6,
       "imgui_version_num": 19300,
       "min_host_version": 366,
       "changes": [
-        "Built with the current plugin SDK headers (desktop 398: Path of Exile 2 1.0). Nothing changes in what the plugin does."
+        "Prices are shown in NPC shops, the \"Buy or Sell\" window: town vendors and the vendors met in maps such as Moment of Zen, Guidance on the Peaks and Hushed Sanctuary. The switch is **NPC shops** on the Overlay Toggles tab, on by default. Needs POEFixer 392 or later."
       ],
       "legacy_folders": []
     },
