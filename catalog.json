@@ -1,7 +1,7 @@
 {
   "schema": 1,
-  "generated": "2026-12-17T11:44:13Z",
-  "source_commit": "dd9c33b377da0047c7a893e1b7a66935f954ff65",
+  "generated": "2026-12-18T16:37:19Z",
+  "source_commit": "8e1f33945e1830218a782923fb738214a243813d",
   "plugins": [
     {
       "id": "AmanamuVoidAlert",
@@ -234,19 +234,19 @@
     {
       "id": "NinjaPricer",
       "name": "Ninja Pricer",
-      "version": "1.0.9",
+      "version": "1.1.0",
       "author": "POEFixer",
-      "description": "Shows item prices on dropped items, in your inventory and stash, in the Ritual shop, in NPC shops and on Runeshape rewards.",
+      "description": "Shows item prices on dropped items, in your inventory and stash, in the Ritual shop, in NPC shops, in reward chests and on Runeshape rewards.",
       "repo": "POEFixer/NinjaPricer",
-      "tag": "v1.0.9",
-      "url": "https://github.com/POEFixer/NinjaPricer/releases/download/v1.0.9/NinjaPricer.zip",
-      "sha256": "7e828487c963b408a79ba586b52bf49c9f418a634f3179591b7c4645add4ab86",
-      "size": 422327,
+      "tag": "v1.1.0",
+      "url": "https://github.com/POEFixer/NinjaPricer/releases/download/v1.1.0/NinjaPricer.zip",
+      "sha256": "b89ccc7c27a95d68bf5815cc666aaa24317631384095559c197623af0e25645f",
+      "size": 423137,
       "sdk_version": 6,
       "imgui_version_num": 19300,
       "min_host_version": 366,
       "changes": [
-        "Prices are shown in NPC shops, the \"Buy or Sell\" window: town vendors and the vendors met in maps such as Moment of Zen, Guidance on the Peaks and Hushed Sanctuary. The switch is **NPC shops** on the Overlay Toggles tab, on by default. Needs POEFixer 392 or later."
+        "Prices are shown in the item window a chest opens, such as the War Spoils reward chest where you take one of the items. The switch is **Reward chests** on the Overlay Toggles tab, on by default. Needs POEFixer 415 or later."
       ],
       "legacy_folders": []
     },
