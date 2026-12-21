@@ -1,7 +1,7 @@
 {
   "schema": 1,
-  "generated": "2026-12-21T14:36:43Z",
-  "source_commit": "a628f4e2fc3f642a98323f3ced166ccac8597217",
+  "generated": "2026-12-21T15:01:11Z",
+  "source_commit": "58bd060d07d007f4abded7a1442bda9b0189a27a",
   "plugins": [
     {
       "id": "AmanamuVoidAlert",
@@ -120,20 +120,19 @@
     {
       "id": "FarmCounter",
       "name": "Farm Counter",
-      "version": "1.1.0",
+      "version": "1.1.1",
       "author": "POEFixer",
       "description": "Records your map runs: loot value, map time, kills, gold and XP per hour, with run history and statistics per map type.",
       "repo": "POEFixer/FarmCounter",
-      "tag": "v1.1.0",
-      "url": "https://github.com/POEFixer/FarmCounter/releases/download/v1.1.0/FarmCounter.zip",
-      "sha256": "16a89a86a5f6a725a84b69c97a1329a50991c2572948e63e992ed7f181dcfff3",
-      "size": 1124398,
+      "tag": "v1.1.1",
+      "url": "https://github.com/POEFixer/FarmCounter/releases/download/v1.1.1/FarmCounter.zip",
+      "sha256": "2cadbc0dc3f07a8573621c4c5749f494e3cd1db28c17e8ccd70a995edd5815d0",
+      "size": 1124463,
       "sdk_version": 6,
       "imgui_version_num": 19300,
       "min_host_version": 366,
       "changes": [
-        "Rare items no longer get the price of a unique. An identified rare (for example a rare Sapphire named \"Oblivion Hope\") was counted at the price of the most expensive unique on its base, hundreds of divines. Such an item now has no price unless you set one in Custom Prices.",
-        "Runs recorded before this version keep the values they were saved with: delete such a run in Statistics if its total is wrong."
+        "The Last Bastion (the unclaimed castle) is counted as a map: its loot, kills, gold and time are recorded, and so is the item you take from its War Spoils chest. In the other Conquerors battles of the endgame the item taken from the chest was already counted, as soon as it is in your backpack."
       ],
       "legacy_folders": []
     },
@@ -315,21 +314,20 @@
     {
       "id": "RitualHelper",
       "name": "Ritual Helper",
-      "version": "1.6.4",
+      "version": "1.6.5",
       "author": "Omer Faruk ARPA, POEFixer",
       "description": "Highlights the Ritual rewards you want in the Favours window, shows their prices and defers them all with one click.",
       "repo": "POEFixer/RitualHelper",
-      "tag": "v1.6.4",
-      "url": "https://github.com/POEFixer/RitualHelper/releases/download/v1.6.4/RitualHelper.zip",
-      "sha256": "804f70b7eae43a9960966a2259ab49fa14a67af414aeec5c4eb2c17c4a49f2db",
-      "size": 467043,
+      "tag": "v1.6.5",
+      "url": "https://github.com/POEFixer/RitualHelper/releases/download/v1.6.5/RitualHelper.zip",
+      "sha256": "c07ff9c64f686341950833bfcb28bad279085d183bd32e8ec70f318dd08afcda",
+      "size": 467253,
       "sdk_version": 6,
       "imgui_version_num": 19300,
       "min_host_version": 364,
       "changes": [
-        "Fixed \"Favours window found, but its buttons were not recognised\": some Favours windows hide the button under the reward grid until defer mode is on (the hourglass shows a padlock there). DEFER now switches defer mode on by itself in such a window and defers the rewards as usual.",
-        "The button under the reward grid is recognised by its game name in every game language: since Path of Exile 2 1.0 its text sits in a label inside the button, so it no longer has to be guessed by its place.",
-        "The discovery dump shows the button's label, and also a button the game hides."
+        "Unique rewards have a price: it is shown on a highlighted unique in the Favours window and in the settings lists, and Defer by value counts it. With a Minimum value set, DEFER now also defers uniques worth at least that much. Before, a unique was deferred only when ticked by name.",
+        "A rare reward never takes the price of a unique on the same base, and a unique the program cannot name gets no price instead of a guess."
       ],
       "legacy_folders": []
     },
