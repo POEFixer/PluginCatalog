@@ -1,7 +1,7 @@
 {
   "schema": 1,
-  "generated": "2026-12-21T15:01:11Z",
-  "source_commit": "58bd060d07d007f4abded7a1442bda9b0189a27a",
+  "generated": "2026-12-21T15:13:31Z",
+  "source_commit": "8f1c5d7dfb8cfb36a3baf969bed79088728e8851",
   "plugins": [
     {
       "id": "AmanamuVoidAlert",
@@ -314,20 +314,21 @@
     {
       "id": "RitualHelper",
       "name": "Ritual Helper",
-      "version": "1.6.5",
+      "version": "1.6.6",
       "author": "Omer Faruk ARPA, POEFixer",
       "description": "Highlights the Ritual rewards you want in the Favours window, shows their prices and defers them all with one click.",
       "repo": "POEFixer/RitualHelper",
-      "tag": "v1.6.5",
-      "url": "https://github.com/POEFixer/RitualHelper/releases/download/v1.6.5/RitualHelper.zip",
-      "sha256": "c07ff9c64f686341950833bfcb28bad279085d183bd32e8ec70f318dd08afcda",
-      "size": 467253,
+      "tag": "v1.6.6",
+      "url": "https://github.com/POEFixer/RitualHelper/releases/download/v1.6.6/RitualHelper.zip",
+      "sha256": "f13e0047229e4c6f85d154a96abbfef3f6a8282c1a27ef404860bdac139c3b77",
+      "size": 469936,
       "sdk_version": 6,
       "imgui_version_num": 19300,
       "min_host_version": 364,
       "changes": [
-        "Unique rewards have a price: it is shown on a highlighted unique in the Favours window and in the settings lists, and Defer by value counts it. With a Minimum value set, DEFER now also defers uniques worth at least that much. Before, a unique was deferred only when ticked by name.",
-        "A rare reward never takes the price of a unique on the same base, and a unique the program cannot name gets no price instead of a guess."
+        "The item list has the uniques of Path of Exile 2 1.0 (such as Vow of Naoma and Molten Tenet).",
+        "Uniques the game renamed go by their name in the game: The Biting Gale (was Kingsguard), Molten Tenet (Infernoclasp), Vow of Naoma (The Dancing Mirage), Reverie (Husk of Dreams), Pledge of Absolution (Aerisvane's Wings), Splinter of Lorrata and Horns of Brynden. What you had ticked under an old name stays ticked under the new one.",
+        "Eshtera's Path, Safrin's Resolve, Zaida's Longevity and the renamed uniques have a price also on POEFixer 417 and older."
       ],
       "legacy_folders": []
     },
