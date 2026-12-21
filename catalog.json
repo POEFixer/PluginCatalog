@@ -1,7 +1,7 @@
 {
   "schema": 1,
-  "generated": "2026-12-20T00:03:25Z",
-  "source_commit": "58182e82f598ef1ab9e5911dcd3e0662160b531a",
+  "generated": "2026-12-21T14:36:43Z",
+  "source_commit": "a628f4e2fc3f642a98323f3ced166ccac8597217",
   "plugins": [
     {
       "id": "AmanamuVoidAlert",
@@ -120,19 +120,20 @@
     {
       "id": "FarmCounter",
       "name": "Farm Counter",
-      "version": "1.0.9",
+      "version": "1.1.0",
       "author": "POEFixer",
       "description": "Records your map runs: loot value, map time, kills, gold and XP per hour, with run history and statistics per map type.",
       "repo": "POEFixer/FarmCounter",
-      "tag": "v1.0.9",
-      "url": "https://github.com/POEFixer/FarmCounter/releases/download/v1.0.9/FarmCounter.zip",
-      "sha256": "a117fadfce7079fee6537b45562aa5956aedeb11a62ec18ded3444ef3d3eca54",
-      "size": 1124043,
+      "tag": "v1.1.0",
+      "url": "https://github.com/POEFixer/FarmCounter/releases/download/v1.1.0/FarmCounter.zip",
+      "sha256": "16a89a86a5f6a725a84b69c97a1329a50991c2572948e63e992ed7f181dcfff3",
+      "size": 1124398,
       "sdk_version": 6,
       "imgui_version_num": 19300,
       "min_host_version": 366,
       "changes": [
-        "Path of Exile 2 patch 1.0.0c: the zone list follows the game, so the maps the patch enabled or renamed are shown by their names (Cabaret, Cloister, Domicile, Ghetto, Mausoleum, Mezzanine, Plaza, Septic, Wharf and others)."
+        "Rare items no longer get the price of a unique. An identified rare (for example a rare Sapphire named \"Oblivion Hope\") was counted at the price of the most expensive unique on its base, hundreds of divines. Such an item now has no price unless you set one in Custom Prices.",
+        "Runs recorded before this version keep the values they were saved with: delete such a run in Statistics if its total is wrong."
       ],
       "legacy_folders": []
     },
