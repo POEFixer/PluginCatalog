@@ -1,7 +1,7 @@
 {
   "schema": 1,
-  "generated": "2026-12-23T14:59:14Z",
-  "source_commit": "4ddfac8492205efb4f5d9e7aa63a9f60604dbc03",
+  "generated": "2026-12-23T23:08:17Z",
+  "source_commit": "16ce6b318b78d01acf71cb6539084f3e1fefc997",
   "plugins": [
     {
       "id": "AmanamuVoidAlert",
@@ -101,38 +101,38 @@
     {
       "id": "ExamplePlugin",
       "name": "Example Plugin",
-      "version": "1.0.7",
+      "version": "1.0.8",
       "author": "POEFixer",
       "description": "Reference plugin for developers: live demos of every SDK service, from entities, buffs and inventories to the game UI tree, memory and prices.",
       "repo": "POEFixer/ExamplePlugin",
-      "tag": "v1.0.7",
-      "url": "https://github.com/POEFixer/ExamplePlugin/releases/download/v1.0.7/ExamplePlugin.zip",
-      "sha256": "d2fa3f8a108dbf11e44651211ead6eedc4413916c241fe8289b0a194532ad09d",
-      "size": 486892,
+      "tag": "v1.0.8",
+      "url": "https://github.com/POEFixer/ExamplePlugin/releases/download/v1.0.8/ExamplePlugin.zip",
+      "sha256": "32830bd17995a364979fcb6aed9111af52de1fb54e7995c909a4b86e495e054e",
+      "size": 487038,
       "sdk_version": 6,
       "imgui_version_num": 19300,
       "min_host_version": 366,
       "changes": [
-        "Path of Exile 2 1.0: the Skills page names the game's 1.0 stat ids (DPS, attacks and casts per second, average damage, the \"shows average damage\" flag)."
+        "Path of Exile 2 patch 1.0.1: the Skills page and the waystone totals on the Inventory page use the game's new stat ids."
       ],
       "legacy_folders": []
     },
     {
       "id": "FarmCounter",
       "name": "Farm Counter",
-      "version": "1.1.1",
+      "version": "1.1.2",
       "author": "POEFixer",
       "description": "Records your map runs: loot value, map time, kills, gold and XP per hour, with run history and statistics per map type.",
       "repo": "POEFixer/FarmCounter",
-      "tag": "v1.1.1",
-      "url": "https://github.com/POEFixer/FarmCounter/releases/download/v1.1.1/FarmCounter.zip",
-      "sha256": "2cadbc0dc3f07a8573621c4c5749f494e3cd1db28c17e8ccd70a995edd5815d0",
-      "size": 1124463,
+      "tag": "v1.1.2",
+      "url": "https://github.com/POEFixer/FarmCounter/releases/download/v1.1.2/FarmCounter.zip",
+      "sha256": "034a0ad9ca862cae29d20a24d17d6c084bfacb65c706723c7719effaa2098ea2",
+      "size": 1124470,
       "sdk_version": 6,
       "imgui_version_num": 19300,
       "min_host_version": 366,
       "changes": [
-        "The Last Bastion (the unclaimed castle) is counted as a map: its loot, kills, gold and time are recorded, and so is the item you take from its War Spoils chest. In the other Conquerors battles of the endgame the item taken from the chest was already counted, as soon as it is in your backpack."
+        "Path of Exile 2 patch 1.0.1: two hideouts are shown by their new names (Edge of Corruption Hideout, The Fractured Church Hideout)."
       ],
       "legacy_folders": []
     },
@@ -180,19 +180,20 @@
     {
       "id": "ForetoldRewards",
       "name": "Foretold Rewards",
-      "version": "1.0.9",
+      "version": "1.1.0",
       "author": "POEFixer",
       "description": "Shows the priced rewards the Rite of the Nameless can offer on each atlas map, so you can plan your route before you run it.",
       "repo": "POEFixer/ForetoldRewards",
-      "tag": "v1.0.9",
-      "url": "https://github.com/POEFixer/ForetoldRewards/releases/download/v1.0.9/ForetoldRewards.zip",
-      "sha256": "16646f003eec8ece6646820d26bab4457310457a815c30da85c6983488f7a2e0",
-      "size": 448368,
+      "tag": "v1.1.0",
+      "url": "https://github.com/POEFixer/ForetoldRewards/releases/download/v1.1.0/ForetoldRewards.zip",
+      "sha256": "5d8b87048c9128278cdc2b24dc29431d80197bcae1d0db65d5c7a5df046153c4",
+      "size": 448442,
       "sdk_version": 6,
       "imgui_version_num": 19300,
       "min_host_version": 366,
       "changes": [
-        "Path of Exile 2 patch 1.0.0c: the list of special map names, used while the game has not given a map's type yet, follows the patch (Precipice is now called Forge)."
+        "Path of Exile 2 patch 1.0.1: what the plugin takes from your Atlas (more maps on a line, the chance of a second reward, the unique rewards) is read from the new game version again. After the patch routes could be planned too short and with wrong rewards.",
+        "The list of special map names, used while the game has not given a map's type yet, follows the patch in every language."
       ],
       "legacy_folders": []
     },
@@ -297,20 +298,20 @@
     {
       "id": "QuickStash",
       "name": "Quick Stash",
-      "version": "1.5.2",
+      "version": "1.5.3",
       "author": "Omer Faruk ARPA, POEFixer",
       "description": "One-click Transfer from your backpack into the open stash, vendor or trade window, and TAKE from the stash by the game's own item search.",
       "repo": "POEFixer/QuickStash",
-      "tag": "v1.5.2",
-      "url": "https://github.com/POEFixer/QuickStash/releases/download/v1.5.2/QuickStash.zip",
-      "sha256": "f08325973b49e00f353cb54e5d8e10b523e284845f05cd21571155a98a8803c0",
-      "size": 530164,
+      "tag": "v1.5.3",
+      "url": "https://github.com/POEFixer/QuickStash/releases/download/v1.5.3/QuickStash.zip",
+      "sha256": "e971fbf9eaed8df19061a290e0b663831bdc51bdfd76b52f7e7463727e123f0a",
+      "size": 530331,
       "sdk_version": 6,
       "imgui_version_num": 19300,
       "min_host_version": 364,
       "changes": [
-        "Path of Exile 2 1.0: the item classes are regenerated from the 1.0 game data (Tower Shields, Targes and Crest Shields replace Shields; Coins are new).",
-        "Path of Exile 2 1.0: the waystone totals (item rarity, pack size, monster rarity, monster effectiveness, waystone drop chance) read the game's 1.0 stats."
+        "Path of Exile 2 patch 1.0.1: the waystone totals (item rarity, pack size, monster rarity, monster effectiveness, waystone drop chance) are searched by their right names again. After the patch each value was found under another total's name.",
+        "The item types the patch added have their item class, so a search for a class finds them."
       ],
       "legacy_folders": []
     },
@@ -359,41 +360,38 @@
     {
       "id": "SekhemaHelper",
       "name": "Sekhema Helper",
-      "version": "1.0.6",
+      "version": "1.0.7",
       "author": "POEFixer",
       "description": "Trial of the Sekhemas helper: scores every room, recommends the best route to the boss and marks it on the in-game map.",
       "repo": "POEFixer/SekhemaHelper",
-      "tag": "v1.0.6",
-      "url": "https://github.com/POEFixer/SekhemaHelper/releases/download/v1.0.6/SekhemaHelper.zip",
-      "sha256": "dac95925813f612a693cd3c7ece879806ba7df57604ee68b8b9b03b41c969c9a",
-      "size": 1406295,
+      "tag": "v1.0.7",
+      "url": "https://github.com/POEFixer/SekhemaHelper/releases/download/v1.0.7/SekhemaHelper.zip",
+      "sha256": "1fc3e61896af9c58f81520044d23ed22441a197f405f0661bbdfcea06c41c36f",
+      "size": 1406296,
       "sdk_version": 6,
       "imgui_version_num": 19300,
       "min_host_version": 366,
       "changes": [
-        "Path of Exile 2 1.0: your armour, evasion, energy shield and life are read from the new game version again, so the build-aware room advice stays right.",
-        "The trial map is found through POEFixer's own game data instead of a fixed place, so a game update no longer hides it; outside a Trial nothing is taken for a trial map unless its rooms are known.",
-        "Honour, Sacred Water and keys are shown only when the game's resource bar is really found; after a game update that moved it they stay hidden instead of showing wrong numbers. The same holds for the marks on the trial map."
+        "Path of Exile 2 patch 1.0.1: the Queen of the Forest body armour (movement speed from evasion) is recognised again, so the build-aware room advice stays right for such a character."
       ],
       "legacy_folders": []
     },
     {
       "id": "SkillDPS",
       "name": "Skill DPS",
-      "version": "1.0.8",
+      "version": "1.0.9",
       "author": "Omer Faruk ARPA, POEFixer",
       "description": "Shows the game's own DPS for each skill on your skill-bar icons, plus an optional movable list of every evaluated skill including minions.",
       "repo": "POEFixer/SkillDPS",
-      "tag": "v1.0.8",
-      "url": "https://github.com/POEFixer/SkillDPS/releases/download/v1.0.8/SkillDPS.zip",
-      "sha256": "2b4ae515b261be3cc53c6ccebdc26bbfc05de93233aff6f6a91820958a55e5b2",
-      "size": 408981,
+      "tag": "v1.0.9",
+      "url": "https://github.com/POEFixer/SkillDPS/releases/download/v1.0.9/SkillDPS.zip",
+      "sha256": "5dc486120b0c7e8f573e1cb603d86e2279546739f501f91e7763b67830a40251",
+      "size": 408983,
       "sdk_version": 6,
       "imgui_version_num": 19300,
       "min_host_version": 366,
       "changes": [
-        "Path of Exile 2 1.0: the skill numbers are read from the new game version again (the game renumbered its stats; before this the plugin would show another stat as a skill's DPS).",
-        "The skill bar's slots find their skills at once instead of after a few seconds of searching."
+        "Path of Exile 2 patch 1.0.1: the average damage numbers are read from the new game version again. The patch renumbered some of the game's stats, so a skill the game shows with average damage instead of DPS could show another number."
       ],
       "legacy_folders": []
     },
@@ -419,50 +417,39 @@
     {
       "id": "TabletReforge",
       "name": "Tablet Reforge",
-      "version": "1.1.5",
+      "version": "1.1.6",
       "author": "v1sualxD, Omer Faruk ARPA, POEFixer",
       "description": "Runs the tablet reforge cycle: takes tablets from your stash, reforges trios at the Forgemaster's Bench and puts the results back.",
       "repo": "POEFixer/TabletReforge",
-      "tag": "v1.1.5",
-      "url": "https://github.com/POEFixer/TabletReforge/releases/download/v1.1.5/TabletReforge.zip",
-      "sha256": "3145cef53b8a9b6d6d14ca1115cd872eefbd663554228a7b4424bf6767be40f4",
-      "size": 604145,
+      "tag": "v1.1.6",
+      "url": "https://github.com/POEFixer/TabletReforge/releases/download/v1.1.6/TabletReforge.zip",
+      "sha256": "f1cad426c338fce682d5f68fe2944b3cd1239f0f08a5dc86d0a5394b45858195",
+      "size": 604199,
       "sdk_version": 6,
       "imgui_version_num": 19300,
       "min_host_version": 366,
       "changes": [
-        "The cycle no longer waits at the stash with \"Waiting for the Tablets subtab of the selected stash tab\" while the Tablets subtab is shown. With the stash tab list expanded beside the stash and a stash tab named with a single digit from 1 to 6, the plugin counted that list as a seventh page button of the Tablets subtab, never found the subtab's controls and stopped after 20 seconds. The page buttons and the category buttons are now taken only from the Tablets subtab itself, so the tab list, its tab names and anything else on screen beside the stash no longer count.",
-        "A stash tab you named \"Tablets\" in the expanded tab list is never taken for the Tablets subtab.",
-        "With the Trials subtab of your Fragment stash tab shown, the cycle now clicks the Tablets subtab instead of waiting.",
-        "While POEFixer cannot tell which stash tab is shown, the cycle keeps to the Tablets subtab of the tab it clicked: the Tablets subtab of another Fragment stash tab is no longer taken for it.",
-        "The Tablets subtab is found in game windows under about 680 pixels high too: its size checks follow the window height.",
-        "A category of the Tablets subtab counts even when the game draws it without its number, so the cycle never clicks the category next to the one it means.",
-        "\"Tablet stash tab\" setting: type the name of your Fragment stash tab, the one with the Fragments, Tablets and Trials subtabs. A name no tab has now holds the cycle with a line saying so (it stops after 20 seconds), instead of the cycle quietly working in another tab.",
-        "Automatic choice (the setting empty), when POEFixer can tell which stash tab is shown: a tab named like Tablets that has no Tablets subtab, such as a normal tab where you keep tablets, is skipped and the next tab named like Tablets or Fragments is tried; when none is left, the cycle stops after about 2 seconds with a line naming the tab, instead of waiting 20 seconds.",
-        "When your Tablet stash tab is not on screen and the tab list cannot be opened to click it, the cycle stops after about 2 seconds with a line saying so instead of waiting 20 seconds.",
-        "When the Tablets subtab is shown but its controls are not recognized yet, the status line now says it waits for the page controls, instead of asking you to select the subtab you already see.",
-        "The bench is called the Forgemaster's Bench in every text, as in Path of Exile 2 1.0.",
-        "Diagnostics: a recording now also writes the last stash walk that failed when the cycle stops (config/tablet-stash-discovery.txt), and each sample lists the cycle's last stash walk (its size, what the size limits cut, the window size) and the tabs the automatic choice skipped."
+        "Path of Exile 2 patch 1.0.1: the list of the game's tablet modifiers follows the patch (new: \"Cannot be applied to Hunting Grounds\")."
       ],
       "legacy_folders": []
     },
     {
       "id": "WaystoneHelper",
       "name": "Waystone Helper",
-      "version": "1.4.8",
+      "version": "1.4.9",
       "author": "Omer Faruk ARPA, POEFixer",
       "description": "Marks waystones in your inventory and stash with affix-count, map-stat and affix-group badges, coloured borders by your own rules, and a hover breakdown.",
       "repo": "POEFixer/WaystoneHelper",
-      "tag": "v1.4.8",
-      "url": "https://github.com/POEFixer/WaystoneHelper/releases/download/v1.4.8/WaystoneHelper.zip",
-      "sha256": "21cb9847d6745d67f65d2c66ea9275f26d069bbedfc558ad15779acac2391a64",
-      "size": 484035,
+      "tag": "v1.4.9",
+      "url": "https://github.com/POEFixer/WaystoneHelper/releases/download/v1.4.9/WaystoneHelper.zip",
+      "sha256": "fb822a4b5d51818eb45d28b2196d061b174c03de12f2ca3b3f021b4a8088be7b",
+      "size": 486047,
       "sdk_version": 6,
       "imgui_version_num": 19300,
       "min_host_version": 364,
       "changes": [
-        "Path of Exile 2 1.0: the waystone totals (item rarity, pack size, monster rarity, monster effectiveness, waystone drop chance) start from the game's 1.0 stats.",
-        "The \"monsters gain damage as extra fire\" map mods are scored with the monster effectiveness stat they grant in 1.0."
+        "Path of Exile 2 patch 1.0.1: the waystone totals are right again. After the patch each badge could show the value of another total: pack size showed the item rarity, monster rarity showed the pack size, and so on.",
+        "The stat keys an older version saved in your settings are replaced by the right ones by themselves. Your groups, colours and other settings stay as they are."
       ],
       "legacy_folders": []
     },
