@@ -1,7 +1,7 @@
 {
   "schema": 1,
-  "generated": "2026-12-21T15:13:31Z",
-  "source_commit": "8f1c5d7dfb8cfb36a3baf969bed79088728e8851",
+  "generated": "2026-12-23T09:11:26Z",
+  "source_commit": "5343eab78f1aa18a755c7930dfab724590045811",
   "plugins": [
     {
       "id": "AmanamuVoidAlert",
@@ -314,21 +314,23 @@
     {
       "id": "RitualHelper",
       "name": "Ritual Helper",
-      "version": "1.6.6",
+      "version": "1.6.7",
       "author": "Omer Faruk ARPA, POEFixer",
-      "description": "Highlights the Ritual rewards you want in the Favours window, shows their prices and defers them all with one click.",
+      "description": "Highlights the Ritual rewards you want in the Favours window, shows their prices and defers them all with one click or a hotkey.",
       "repo": "POEFixer/RitualHelper",
-      "tag": "v1.6.6",
-      "url": "https://github.com/POEFixer/RitualHelper/releases/download/v1.6.6/RitualHelper.zip",
-      "sha256": "f13e0047229e4c6f85d154a96abbfef3f6a8282c1a27ef404860bdac139c3b77",
-      "size": 469936,
+      "tag": "v1.6.7",
+      "url": "https://github.com/POEFixer/RitualHelper/releases/download/v1.6.7/RitualHelper.zip",
+      "sha256": "9f416092c627993b5b2144552099d64c92e3aa9d130053892b34a0fe24225c0d",
+      "size": 482317,
       "sdk_version": 6,
       "imgui_version_num": 19300,
       "min_host_version": 364,
       "changes": [
-        "The item list has the uniques of Path of Exile 2 1.0 (such as Vow of Naoma and Molten Tenet).",
-        "Uniques the game renamed go by their name in the game: The Biting Gale (was Kingsguard), Molten Tenet (Infernoclasp), Vow of Naoma (The Dancing Mirage), Reverie (Husk of Dreams), Pledge of Absolution (Aerisvane's Wings), Splinter of Lorrata and Horns of Brynden. What you had ticked under an old name stays ticked under the new one.",
-        "Eshtera's Path, Safrin's Resolve, Zaida's Longevity and the renamed uniques have a price also on POEFixer 417 and older."
+        "New: a hotkey for DEFER. Set it under Clicking > Defer hotkey (a key or an extra mouse button); while a Favours window is open it does what the button does, and the button shows the key.",
+        "Fixed: DEFER could need a second press. Clicking the button could take the input focus from the game, and the plugin's first click was then spent on giving it back, so defer mode stayed off. The game now gets its focus back before the first click.",
+        "A press counts when the mouse slips slightly off the button, a run waits until your hand rests after the click, and a small nudge of the mouse no longer stops it (a real movement still does).",
+        "The cursor is put back only when the plugin has moved it, and never after you switched to another program.",
+        "The button is redrawn: larger, with a thick bronze frame, the number of rewards on a badge, and clear hover and pressed looks. The progress of a run is a bar in its place, and messages have the same style."
       ],
       "legacy_folders": []
     },
