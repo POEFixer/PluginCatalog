@@ -1,7 +1,7 @@
 {
   "schema": 1,
-  "generated": "2026-12-23T09:11:26Z",
-  "source_commit": "5343eab78f1aa18a755c7930dfab724590045811",
+  "generated": "2026-12-23T12:54:38Z",
+  "source_commit": "e286619d8de946c076cad6113e90f7d4fa9fff0a",
   "plugins": [
     {
       "id": "AmanamuVoidAlert",
@@ -314,23 +314,23 @@
     {
       "id": "RitualHelper",
       "name": "Ritual Helper",
-      "version": "1.6.7",
+      "version": "1.6.8",
       "author": "Omer Faruk ARPA, POEFixer",
       "description": "Highlights the Ritual rewards you want in the Favours window, shows their prices and defers them all with one click or a hotkey.",
       "repo": "POEFixer/RitualHelper",
-      "tag": "v1.6.7",
-      "url": "https://github.com/POEFixer/RitualHelper/releases/download/v1.6.7/RitualHelper.zip",
-      "sha256": "9f416092c627993b5b2144552099d64c92e3aa9d130053892b34a0fe24225c0d",
-      "size": 482317,
+      "tag": "v1.6.8",
+      "url": "https://github.com/POEFixer/RitualHelper/releases/download/v1.6.8/RitualHelper.zip",
+      "sha256": "b9163dad8a6f7fea2357ed9b91385e343b9153e5c92aac26abc19c14f4bdb5cc",
+      "size": 483458,
       "sdk_version": 6,
       "imgui_version_num": 19300,
       "min_host_version": 364,
       "changes": [
-        "New: a hotkey for DEFER. Set it under Clicking > Defer hotkey (a key or an extra mouse button); while a Favours window is open it does what the button does, and the button shows the key.",
-        "Fixed: DEFER could need a second press. Clicking the button could take the input focus from the game, and the plugin's first click was then spent on giving it back, so defer mode stayed off. The game now gets its focus back before the first click.",
-        "A press counts when the mouse slips slightly off the button, a run waits until your hand rests after the click, and a small nudge of the mouse no longer stops it (a real movement still does).",
-        "The cursor is put back only when the plugin has moved it, and never after you switched to another program.",
-        "The button is redrawn: larger, with a thick bronze frame, the number of rewards on a badge, and clear hover and pressed looks. The progress of a run is a bar in its place, and messages have the same style."
+        "New: Chaos Orbs under Defer by value, both for the Minimum value and for Show prices in. Chaos is now the default.",
+        "A minimum value or a currency you had set stays as it was. If you never changed these settings, prices are now shown in Chaos; you can switch them back to Exalted.",
+        "The line under the prices also gives the Chaos rate: 1 Divine in Chaos and in Exalted.",
+        "With prices in Divine, an item too cheap for it shows its price in Chaos instead of \"0.00 div\", and the line under a small minimum value in Exalted gives it in Chaos instead of \"0.00 Divine\".",
+        "A stack worth exactly the minimum value counts: ten Chaos Orbs could miss a minimum of 10 Chaos, because their market price moves slightly around 1."
       ],
       "legacy_folders": []
     },
