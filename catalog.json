@@ -1,7 +1,7 @@
 {
   "schema": 1,
-  "generated": "2026-12-23T23:08:17Z",
-  "source_commit": "16ce6b318b78d01acf71cb6539084f3e1fefc997",
+  "generated": "2026-12-24T08:12:52Z",
+  "source_commit": "66e9aea9a3a4b7039f8fd379c03dfe294b9161cb",
   "plugins": [
     {
       "id": "AmanamuVoidAlert",
@@ -120,19 +120,22 @@
     {
       "id": "FarmCounter",
       "name": "Farm Counter",
-      "version": "1.1.2",
+      "version": "1.1.3",
       "author": "POEFixer",
       "description": "Records your map runs: loot value, map time, kills, gold and XP per hour, with run history and statistics per map type.",
       "repo": "POEFixer/FarmCounter",
-      "tag": "v1.1.2",
-      "url": "https://github.com/POEFixer/FarmCounter/releases/download/v1.1.2/FarmCounter.zip",
-      "sha256": "034a0ad9ca862cae29d20a24d17d6c084bfacb65c706723c7719effaa2098ea2",
-      "size": 1124470,
+      "tag": "v1.1.3",
+      "url": "https://github.com/POEFixer/FarmCounter/releases/download/v1.1.3/FarmCounter.zip",
+      "sha256": "6bd9456bd4b3ec664ec7a08c45235ef5884e0586f6ed3bec927b22b6acf15fbd",
+      "size": 1128126,
       "sdk_version": 6,
       "imgui_version_num": 19300,
       "min_host_version": 366,
       "changes": [
-        "Path of Exile 2 patch 1.0.1: two hideouts are shown by their new names (Edge of Corruption Hideout, The Fractured Church Hideout)."
+        "Items you move between the backpack and a stash are no longer counted, wherever the stash stands: at the entrance of The Burning Monolith and the other pinnacle areas, in the Simulacrum, in a claimed hideout map. What you take out is not added to the loot, and loot you put away stays in the run's total instead of being subtracted. This works for your own stash and the guild stash.",
+        "The Vaal Ruins (in front of Atziri's Temple) and the Monastery of the Keepers are no longer recorded as maps. A visit there pauses the current run, and going back into the same Temple or map continues it.",
+        "Hiveblood and Atziri beacons you spend between two visits of the same map no longer lower the gain of its run.",
+        "Runs recorded before this version keep their values: delete such a run in Statistics if its total is wrong."
       ],
       "legacy_folders": []
     },
