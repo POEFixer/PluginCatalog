@@ -1,7 +1,7 @@
 {
   "schema": 1,
-  "generated": "2026-12-25T09:35:01Z",
-  "source_commit": "c023a0310d099263043944128b5dc36b02230883",
+  "generated": "2026-12-26T12:40:59Z",
+  "source_commit": "b65199898afa66094ac447b9fbdcd68a7c793c23",
   "plugins": [
     {
       "id": "AmanamuVoidAlert",
@@ -147,24 +147,19 @@
     {
       "id": "FarmCounter",
       "name": "Farm Counter",
-      "version": "1.1.5",
+      "version": "1.1.6",
       "author": "POEFixer",
       "description": "Records your map runs: loot value, map time, kills, gold and XP per hour, with run history and statistics per map type.",
       "repo": "POEFixer/FarmCounter",
-      "tag": "v1.1.5",
-      "url": "https://github.com/POEFixer/FarmCounter/releases/download/v1.1.5/FarmCounter.zip",
-      "sha256": "9e2ffeaa53a27d442e95f281c4adb822ac27e0aa436f5b0c2670fa082517b900",
-      "size": 1158270,
+      "tag": "v1.1.6",
+      "url": "https://github.com/POEFixer/FarmCounter/releases/download/v1.1.6/FarmCounter.zip",
+      "sha256": "307f107c557e19d9783fbfac49adbc9bdaf97da3088c3fc11154f6b7882577d6",
+      "size": 1158345,
       "sdk_version": 6,
       "imgui_version_num": 19300,
       "min_host_version": 366,
       "changes": [
-        "Drops picked up right before you take a portal, or right after you come back to the map, are counted, and nothing is counted twice after a return.",
-        "The map and session timers stop in the Esc menu of Path of Exile 2 1.0.",
-        "The overlay and Statistics show the same values. Without price data they show -- instead of a wrong amount.",
-        "Settings, custom prices, zone names and the history survive a full disk or a file another program holds. A damaged file is read from its backup.",
-        "Saved runs keep their loot icons when the program's folder is moved.",
-        "Less work in maps without the beacon counter and beside many monsters."
+        "The sound after a Vaal Beacon is off when you install the plugin. To hear it, tick \"Sound on beacon gain\" on the plugin's Atziri tab. If you already had the plugin, your setting stays as it is."
       ],
       "legacy_folders": []
     },
