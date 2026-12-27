@@ -1,7 +1,7 @@
 {
   "schema": 1,
-  "generated": "2026-12-27T19:16:29Z",
-  "source_commit": "e32d64c22d3bcacceabdaf7ee640a1f56a592b08",
+  "generated": "2026-12-27T20:31:34Z",
+  "source_commit": "eb5b81d75778cb947e8d1f85a5411851c6ebe915",
   "plugins": [
     {
       "id": "AmanamuVoidAlert",
@@ -116,22 +116,21 @@
     {
       "id": "ExamplePlugin",
       "name": "Example Plugin",
-      "version": "1.0.9",
+      "version": "1.1.0",
       "author": "POEFixer",
       "description": "Reference plugin for developers: live demos of every SDK service, from entities, buffs and inventories to the game UI tree, memory and prices.",
       "repo": "POEFixer/ExamplePlugin",
-      "tag": "v1.0.9",
-      "url": "https://github.com/POEFixer/ExamplePlugin/releases/download/v1.0.9/ExamplePlugin.zip",
-      "sha256": "da36e2e8eef574118a071922488f39ac80aa62a76329efb6f50193d889044d14",
-      "size": 509941,
+      "tag": "v1.1.0",
+      "url": "https://github.com/POEFixer/ExamplePlugin/releases/download/v1.1.0/ExamplePlugin.zip",
+      "sha256": "9b94fa68252db49079134856c18692dc24a429c4b775057f2a199ae14812f510",
+      "size": 530033,
       "sdk_version": 6,
       "imgui_version_num": 19300,
       "min_host_version": 366,
       "changes": [
-        "The UI Explorer no longer crashes on an element without children or freezes during a search.",
-        "\"Scan & price inventory\" prices the backpack; buff sorting, the hex viewer's size and the map projection are corrected.",
-        "The skill timing sampler assigns its samples by itself.",
-        "The open window no longer copies every entity of the area on each frame."
+        "New tab Currency Exchange (`ctx->Exchange`, POEFixer 430 and later): what the program's Currency Exchange does, its orders and rules, and one buy rule of the plugin's own with a total and a highest price. It is off until you tick it, and trading needs your permission at the top of the plugin's tab.",
+        "The Prices page shows the league and the source of the prices (`ctx->Prices.GetOrigin()`, POEFixer 429 and later).",
+        "Built with the plugin SDK headers of POEFixer 430."
       ],
       "legacy_folders": []
     },
