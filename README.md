@@ -4,7 +4,7 @@ The plugins POE2Fixer's Plugin Manager offers (Plugins → Plugin Manager). `cat
 
 | Plugin | Version | Description |
 |---|---|---|
-| [Amanamu Void Alert](https://github.com/POEFixer/AmanamuVoidAlert) | [1.0.8](https://github.com/POEFixer/AmanamuVoidAlert/releases/tag/v1.0.8) | Marks Amanamu's Void abyss monsters with a ring, a label and an edge arrow whose colour shows whether the monster is still in its void cloud. |
+| [Amanamu Void Alert](https://github.com/POEFixer/AmanamuVoidAlert) | [1.0.9](https://github.com/POEFixer/AmanamuVoidAlert/releases/tag/v1.0.9) | Marks rare monsters that carry an abyss modifier you chose, such as Amanamu's Void with its cloud state, with a ring, a label and an edge arrow. |
 | [Auto My Aim](https://github.com/POEFixer/AutoMyAim) | [1.1.5](https://github.com/POEFixer/AutoMyAim/releases/tag/v1.1.5) | Moves the cursor onto the best monster near you while you hold a key or after a toggle, so skills cast at it; line of sight, rarity and life priority. |
 | [Belt Toggle On Buff](https://github.com/POEFixer/BeltToggleOnBuff) | [1.0.8](https://github.com/POEFixer/BeltToggleOnBuff/releases/tag/v1.0.8) | Re-equips your belt automatically (open inventory, two clicks, close) when a Walker monster dies near you or a new stolen-modifier buff appears. |
 | [Buff Overlay](https://github.com/POEFixer/BuffOverlay) | [1.0.9](https://github.com/POEFixer/BuffOverlay/releases/tag/v1.0.9) | Shows chosen buffs and skill states as icons, charges, time left or custom text anywhere on screen, with a live preview and drag-to-place. |
@@ -28,4 +28,4 @@ The plugins POE2Fixer's Plugin Manager offers (Plugins → Plugin Manager). `cat
 | [Waystone Helper](https://github.com/POEFixer/WaystoneHelper) | [1.5.0](https://github.com/POEFixer/WaystoneHelper/releases/tag/v1.5.0) | Marks waystones in your inventory and stash with affix-count, map-stat and affix-group badges, coloured borders by your own rules, and a hover breakdown. |
 | [Where Are You Going](https://github.com/POEFixer/WhereAreYouGoing) | [1.0.7](https://github.com/POEFixer/WhereAreYouGoing/releases/tag/v1.0.7) | Draws a ring on the ground around rare and unique monsters (or any rarity you pick) and can show a line to where each one is going. |
 
-Generated 2026-12-27T14:16:03Z from POEFixer/POE2Fixer source commit `6e2b4a941`.
+Generated 2026-12-27T19:16:29Z from POEFixer/POE2Fixer source commit `e32d64c22`.

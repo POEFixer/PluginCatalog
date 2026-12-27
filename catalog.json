@@ -1,28 +1,29 @@
 {
   "schema": 1,
-  "generated": "2026-12-27T14:16:03Z",
-  "source_commit": "6e2b4a941916a059b7c1c3e60568bc17187b1826",
+  "generated": "2026-12-27T19:16:29Z",
+  "source_commit": "e32d64c22d3bcacceabdaf7ee640a1f56a592b08",
   "plugins": [
     {
       "id": "AmanamuVoidAlert",
       "name": "Amanamu Void Alert",
-      "version": "1.0.8",
+      "version": "1.0.9",
       "author": "1k4ru5g3, POEFixer",
-      "description": "Marks Amanamu's Void abyss monsters with a ring, a label and an edge arrow whose colour shows whether the monster is still in its void cloud.",
+      "description": "Marks rare monsters that carry an abyss modifier you chose, such as Amanamu's Void with its cloud state, with a ring, a label and an edge arrow.",
       "repo": "POEFixer/AmanamuVoidAlert",
-      "tag": "v1.0.8",
-      "url": "https://github.com/POEFixer/AmanamuVoidAlert/releases/download/v1.0.8/AmanamuVoidAlert.zip",
-      "sha256": "8c8ec93dc4f2f8d6a0de3f3a023938673ec997290584b0c0b7ad94a942591027",
-      "size": 382434,
+      "tag": "v1.0.9",
+      "url": "https://github.com/POEFixer/AmanamuVoidAlert/releases/download/v1.0.9/AmanamuVoidAlert.zip",
+      "sha256": "d3bb9d6e20b5a33fcec20141262b2b131545f75ab284298e51688610f466133d",
+      "size": 401706,
       "sdk_version": 6,
       "imgui_version_num": 19300,
       "min_host_version": 364,
       "changes": [
-        "A monster whose modifiers could not be read at first is marked after all.",
-        "Turning off \"Also find by Amanamu's Void buff\", or turning on \"Only rare and unique monsters\", removes the markers that no longer fit at once.",
-        "A monster that vanishes inside its cloud no longer turns to \"Out of cloud\".",
-        "The two label lines no longer cover each other at the top of the screen.",
-        "Settings that cannot be saved are named in the program log with the cause, and a power loss right after a change no longer empties them."
+        "Choose which rare monsters are marked: \"Alert for\" lists every abyss modifier, the three Lichborn ones (Amanamu's Void, Kurgal's Last Gasp, Ulaman's Legion) and the fourteen Abyssal ones. All are ticked at first.",
+        "Works at abysses, inside the Abyssal Depths, and on maps whose modifier gives every rare monster an Abyssal modifier.",
+        "A monster that gains one of these modifiers later is marked within about a second.",
+        "The label names every ticked modifier of the monster, as the game writes them. Kurgal's Last Gasp, Ulaman's Legion and the Abyssal modifiers have colours of their own under \"Look\".",
+        "An abyss monster with another modifier that stands in the cloud of Amanamu's Void is no longer taken for Amanamu's.",
+        "The text of an edge arrow that points up or down stands next to the arrow."
       ],
       "legacy_folders": []
     },
