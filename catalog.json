@@ -1,7 +1,7 @@
 {
   "schema": 1,
-  "generated": "2026-12-26T12:40:59Z",
-  "source_commit": "b65199898afa66094ac447b9fbdcd68a7c793c23",
+  "generated": "2026-12-27T11:56:08Z",
+  "source_commit": "2347e64dd52057be8ed4d8eba5e53adc8967ffb5",
   "plugins": [
     {
       "id": "AmanamuVoidAlert",
@@ -487,26 +487,19 @@
     {
       "id": "TabletReforge",
       "name": "Tablet Reforge",
-      "version": "1.1.7",
+      "version": "1.1.8",
       "author": "v1sualxD, Omer Faruk ARPA, POEFixer",
       "description": "Runs the tablet reforge cycle: takes tablets from your stash, reforges trios at the Forgemaster's Bench and puts the results back.",
       "repo": "POEFixer/TabletReforge",
-      "tag": "v1.1.7",
-      "url": "https://github.com/POEFixer/TabletReforge/releases/download/v1.1.7/TabletReforge.zip",
-      "sha256": "bd41f34d417582b4782c7f5cfffba44ce85f133c312583a89b35a69928c3db2c",
-      "size": 623907,
+      "tag": "v1.1.8",
+      "url": "https://github.com/POEFixer/TabletReforge/releases/download/v1.1.8/TabletReforge.zip",
+      "sha256": "0c64a4deea66c2f7232ff7ace4cef2b21fe47141469af985f16aa0c76853d8d9",
+      "size": 624468,
       "sdk_version": 6,
       "imgui_version_num": 19300,
       "min_host_version": 366,
       "changes": [
-        "The bench is found in game windows higher than about 1520 pixels (2560x1600, 4K).",
-        "The cycle no longer stops when the stash or the bench opens during a click, when a returned tablet switches the stash's subtab, or when a result is identical to a tablet still planned.",
-        "Start works after you stopped a cycle with the POEFixer menu open. Without a character in the game it says what is missing.",
-        "Your categories and keep filters are no longer lost when the settings file is locked or damaged at the start.",
-        "A Forgemaster's Bench window the plugin does not recognise is named as such, instead of asking you to close your inventory.",
-        "Tablets returned to the stash are no longer left out of later passes of the same cycle.",
-        "Ctrl or the left mouse button no longer stays pressed when POEFixer pauses the plugin in the middle of a click.",
-        "The bonus list names every tablet modifier of the game. Transfer speed 0 is slower than 1 again."
+        "When the cycle stops because of what is in your clipboard, for example a screenshot, the message says so and what to do: copy any short text and start again."
       ],
       "legacy_folders": []
     },
