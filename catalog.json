@@ -1,7 +1,7 @@
 {
   "schema": 1,
-  "generated": "2026-12-27T11:56:08Z",
-  "source_commit": "2347e64dd52057be8ed4d8eba5e53adc8967ffb5",
+  "generated": "2026-12-27T13:34:31Z",
+  "source_commit": "0c3f4dfabdf96bd09418bf06a810a6b0b37b6812",
   "plugins": [
     {
       "id": "AmanamuVoidAlert",
@@ -487,19 +487,19 @@
     {
       "id": "TabletReforge",
       "name": "Tablet Reforge",
-      "version": "1.1.8",
+      "version": "1.1.9",
       "author": "v1sualxD, Omer Faruk ARPA, POEFixer",
       "description": "Runs the tablet reforge cycle: takes tablets from your stash, reforges trios at the Forgemaster's Bench and puts the results back.",
       "repo": "POEFixer/TabletReforge",
-      "tag": "v1.1.8",
-      "url": "https://github.com/POEFixer/TabletReforge/releases/download/v1.1.8/TabletReforge.zip",
-      "sha256": "0c64a4deea66c2f7232ff7ace4cef2b21fe47141469af985f16aa0c76853d8d9",
-      "size": 624468,
+      "tag": "v1.1.9",
+      "url": "https://github.com/POEFixer/TabletReforge/releases/download/v1.1.9/TabletReforge.zip",
+      "sha256": "2aef8ab13ecae5bf855bdd6dacdc1cc1e32cddeaeff205cf442e888db207efe4",
+      "size": 624760,
       "sdk_version": 6,
       "imgui_version_num": 19300,
       "min_host_version": 366,
       "changes": [
-        "When the cycle stops because of what is in your clipboard, for example a screenshot, the message says so and what to do: copy any short text and start again."
+        "The cycle no longer stops after it goes to the next stash page with \"the hovered stash tablet could not be checked within 20 seconds\". A page the game had just loaded could be taken for a guild stash tab for a moment. A page that is lost is now selected again."
       ],
       "legacy_folders": []
     },
