@@ -1,7 +1,7 @@
 {
   "schema": 1,
-  "generated": "2026-12-27T20:31:34Z",
-  "source_commit": "eb5b81d75778cb947e8d1f85a5411851c6ebe915",
+  "generated": "2026-12-28T06:58:04Z",
+  "source_commit": "69b91070c7f248b4eb4771f5a47b52a0e798146a",
   "plugins": [
     {
       "id": "AmanamuVoidAlert",
@@ -116,21 +116,19 @@
     {
       "id": "ExamplePlugin",
       "name": "Example Plugin",
-      "version": "1.1.0",
+      "version": "1.1.1",
       "author": "POEFixer",
       "description": "Reference plugin for developers: live demos of every SDK service, from entities, buffs and inventories to the game UI tree, memory and prices.",
       "repo": "POEFixer/ExamplePlugin",
-      "tag": "v1.1.0",
-      "url": "https://github.com/POEFixer/ExamplePlugin/releases/download/v1.1.0/ExamplePlugin.zip",
-      "sha256": "9b94fa68252db49079134856c18692dc24a429c4b775057f2a199ae14812f510",
-      "size": 530033,
+      "tag": "v1.1.1",
+      "url": "https://github.com/POEFixer/ExamplePlugin/releases/download/v1.1.1/ExamplePlugin.zip",
+      "sha256": "68179f7e8a34a485530556a5fe7851dd3455d03091b725c7a12db21aa6f454ca",
+      "size": 530055,
       "sdk_version": 6,
       "imgui_version_num": 19300,
       "min_host_version": 366,
       "changes": [
-        "New tab Currency Exchange (`ctx->Exchange`, POEFixer 430 and later): what the program's Currency Exchange does, its orders and rules, and one buy rule of the plugin's own with a total and a highest price. It is off until you tick it, and trading needs your permission at the top of the plugin's tab.",
-        "The Prices page shows the league and the source of the prices (`ctx->Prices.GetOrigin()`, POEFixer 429 and later).",
-        "Built with the plugin SDK headers of POEFixer 430."
+        "Built with the plugin SDK headers of POEFixer 431: the Currency Exchange tab also says so when an order was collected before the program saw how it ended. The rule then waits for you, as after an order you closed yourself."
       ],
       "legacy_folders": []
     },
