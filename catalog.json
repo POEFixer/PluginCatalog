@@ -1,7 +1,7 @@
 {
   "schema": 1,
-  "generated": "2026-12-31T08:53:38Z",
-  "source_commit": "3b7654e9e1ed4b92e104093c063a204699acbe8c",
+  "generated": "2026-12-31T10:59:17Z",
+  "source_commit": "8027cd37c3777fee4ed56c1bc7dfa44c39db7739",
   "plugins": [
     {
       "id": "AmanamuVoidAlert",
@@ -399,19 +399,21 @@
     {
       "id": "TabletReforge",
       "name": "Tablet Reforge",
-      "version": "1.2.0",
+      "version": "1.2.1",
       "author": "v1sualxD, Omer Faruk ARPA, POEFixer",
-      "description": "Runs the tablet reforge cycle: takes tablets from your stash, reforges trios at the Forgemaster's Bench and puts the results back.",
+      "description": "Reforges trios at the Forgemaster's Bench: tablets from your stash and back into it, or the relics you carry in your bag.",
       "repo": "POEFixer/TabletReforge",
-      "tag": "v1.2.0",
-      "url": "https://github.com/POEFixer/TabletReforge/releases/download/v1.2.0/TabletReforge.zip",
-      "sha256": "4482e12e8bd4fbe4114979ee216f89556c5446e86a3f9cde2b651736977052b9",
-      "size": 626865,
+      "tag": "v1.2.1",
+      "url": "https://github.com/POEFixer/TabletReforge/releases/download/v1.2.1/TabletReforge.zip",
+      "sha256": "b1400f2ac576a1f0ec4c80f3574346bf45b9156f59452d6e5b84c0e99dd89e08",
+      "size": 678601,
       "sdk_version": 6,
       "imgui_version_num": 19300,
       "min_host_version": 366,
       "changes": [
-        "Built with the plugin SDK headers of POEFixer 438. Nothing changes in what the plugin does."
+        "New: \"Relics in your bag\" reforges the relics you carry, three of one kind at a time, and leaves the results in your bag. Your stash is not used. Tick the kinds of relics and the modifiers to keep, open the Forgemaster's Bench (or stand near it) and press the button. Reforging destroys the three relics, so make the first run with a few cheap ones.",
+        "It uses only identified Magic relics, never unique, corrupted, mirrored or Sanctified ones, and keeps every relic with a modifier it does not know. It presses Reforge only after the game itself has switched that button on for exactly these three relics; anything unexpected stops it with the reason. It needs POEFixer 438 or newer.",
+        "Nothing changes in the tablet cycle."
       ],
       "legacy_folders": []
     },

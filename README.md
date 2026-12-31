@@ -24,8 +24,8 @@ The plugins POE2Fixer's Plugin Manager offers (Plugins → Plugin Manager). `cat
 | [Sekhema Helper](https://github.com/POEFixer/SekhemaHelper) | [1.0.9](https://github.com/POEFixer/SekhemaHelper/releases/tag/v1.0.9) | Trial of the Sekhemas helper: scores every room, recommends the best route to the boss and marks it on the in-game map. |
 | [Skill DPS](https://github.com/POEFixer/SkillDPS) | [1.1.1](https://github.com/POEFixer/SkillDPS/releases/tag/v1.1.1) | Shows the game's own DPS for each skill on your skill-bar icons, plus an optional movable list of every evaluated skill including minions. |
 | [Tablet Helper](https://github.com/POEFixer/TabletHelper) | [1.5.1](https://github.com/POEFixer/TabletHelper/releases/tag/v1.5.1) | Highlights Precursor Tablets in your inventory, stash, guild stash and merchant windows, coloured by type and filtered by bonuses, roll values and uses left. |
-| [Tablet Reforge](https://github.com/POEFixer/TabletReforge) | [1.2.0](https://github.com/POEFixer/TabletReforge/releases/tag/v1.2.0) | Runs the tablet reforge cycle: takes tablets from your stash, reforges trios at the Forgemaster's Bench and puts the results back. |
+| [Tablet Reforge](https://github.com/POEFixer/TabletReforge) | [1.2.1](https://github.com/POEFixer/TabletReforge/releases/tag/v1.2.1) | Reforges trios at the Forgemaster's Bench: tablets from your stash and back into it, or the relics you carry in your bag. |
 | [Waystone Helper](https://github.com/POEFixer/WaystoneHelper) | [1.5.1](https://github.com/POEFixer/WaystoneHelper/releases/tag/v1.5.1) | Marks waystones in your inventory and stash with affix-count, map-stat and affix-group badges, coloured borders by your own rules, and a hover breakdown. |
 | [Where Are You Going](https://github.com/POEFixer/WhereAreYouGoing) | [1.0.8](https://github.com/POEFixer/WhereAreYouGoing/releases/tag/v1.0.8) | Draws a ring on the ground around rare and unique monsters (or any rarity you pick) and can show a line to where each one is going. |
 
-Generated 2026-12-31T08:53:38Z from POEFixer/POE2Fixer source commit `3b7654e9e`.
+Generated 2026-12-31T10:59:17Z from POEFixer/POE2Fixer source commit `8027cd37c`.
