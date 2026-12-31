@@ -1,7 +1,7 @@
 {
   "schema": 1,
-  "generated": "2026-12-31T10:59:17Z",
-  "source_commit": "8027cd37c3777fee4ed56c1bc7dfa44c39db7739",
+  "generated": "2026-12-31T20:51:53Z",
+  "source_commit": "3cde05ceeb7f79b45166b888775b626f7856fc40",
   "plugins": [
     {
       "id": "AmanamuVoidAlert",
@@ -63,19 +63,22 @@
     {
       "id": "BuffOverlay",
       "name": "Buff Overlay",
-      "version": "1.1.0",
+      "version": "1.1.1",
       "author": "1k4ru5g3, POEFixer",
       "description": "Shows chosen buffs and skill states as icons, charges, time left or custom text anywhere on screen, with a live preview and drag-to-place.",
       "repo": "POEFixer/BuffOverlay",
-      "tag": "v1.1.0",
-      "url": "https://github.com/POEFixer/BuffOverlay/releases/download/v1.1.0/BuffOverlay.zip",
-      "sha256": "5048fec56e982ddfbb948d3d5655405d5064dce77a5fd14b01a7dbdf18e02ea7",
-      "size": 436748,
+      "tag": "v1.1.1",
+      "url": "https://github.com/POEFixer/BuffOverlay/releases/download/v1.1.1/BuffOverlay.zip",
+      "sha256": "53620f67e9ed32e84d8b28ead92cb03c724b80380e4fb9b14b668e34c2b69170",
+      "size": 465633,
       "sdk_version": 6,
       "imgui_version_num": 19300,
       "min_host_version": 364,
       "changes": [
-        "Built with the plugin SDK headers of POEFixer 438. Nothing changes in what the plugin does."
+        "New part \"Only while\": up to 3 extra conditions for a tracker, on your buffs and skills. The tracker shows only while all of them hold, for example an icon that appears only while a skill is ready and you have 5 Power Charges.",
+        "\"Show when\" and \"Compare with\" now work for buffs too: show a buff only from a number of charges or stacks on.",
+        "A dot beside each condition shows whether it holds right now.",
+        "Your trackers keep working as before. A comparison that was saved for a buff without any effect is cleared."
       ],
       "legacy_folders": []
     },
