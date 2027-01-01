@@ -1,7 +1,7 @@
 {
   "schema": 1,
-  "generated": "2027-01-01T09:25:32Z",
-  "source_commit": "64b592f4f69df74f349ec93873059ddfe1090943",
+  "generated": "2027-01-01T10:26:42Z",
+  "source_commit": "db13ad5dea4353fc484972a733a7c70b6963d445",
   "plugins": [
     {
       "id": "AmanamuVoidAlert",
@@ -285,19 +285,21 @@
     {
       "id": "QuickStash",
       "name": "Quick Stash",
-      "version": "1.5.5",
+      "version": "1.5.6",
       "author": "Omer Faruk ARPA, POEFixer",
       "description": "One-click Transfer from your backpack into the open stash, vendor or trade window, and TAKE from the stash by the game's own item search.",
       "repo": "POEFixer/QuickStash",
-      "tag": "v1.5.5",
-      "url": "https://github.com/POEFixer/QuickStash/releases/download/v1.5.5/QuickStash.zip",
-      "sha256": "4af59a1a3adced4169d1bf856d59fd227c57739df1e89a8f0b1a8966f6a60ade",
-      "size": 547621,
+      "tag": "v1.5.6",
+      "url": "https://github.com/POEFixer/QuickStash/releases/download/v1.5.6/QuickStash.zip",
+      "sha256": "03d45be514d81fc8dc62107add21e160bf61aa0ff1ac7c17ea504d822d4797c6",
+      "size": 556558,
       "sdk_version": 6,
       "imgui_version_num": 19300,
       "min_host_version": 364,
       "changes": [
-        "Built with the plugin SDK headers of POEFixer 438. Nothing changes in what the plugin does."
+        "TAKE goes only by the text in the game's search box. Another text at the same height (the gold amount in a narrow game window, the name of a hideout person behind the stash window) no longer hides the button and is never used as the search.",
+        "An empty search box is called empty under \"How it works\", not \"not readable\". TAKE appears once you type something; the help no longer says that an empty box takes the whole tab.",
+        "The text report of Diagnostics says whether the search box was found, which texts lie in its row and how far from it, and whether the whole game UI was looked at. The list of UI texts starts with that row."
       ],
       "legacy_folders": []
     },
@@ -345,23 +347,22 @@
     {
       "id": "SekhemaHelper",
       "name": "Sekhema Helper",
-      "version": "1.1.0",
+      "version": "1.1.1",
       "author": "POEFixer",
       "description": "Trial of the Sekhemas helper: scores every room, recommends the best route to the boss and marks it on the in-game map.",
       "repo": "POEFixer/SekhemaHelper",
-      "tag": "v1.1.0",
-      "url": "https://github.com/POEFixer/SekhemaHelper/releases/download/v1.1.0/SekhemaHelper.zip",
-      "sha256": "ef31d2afac499c12017274c66f9fe9c41863adf9f276fd7d16001ed10e3a2385",
-      "size": 1431045,
+      "tag": "v1.1.1",
+      "url": "https://github.com/POEFixer/SekhemaHelper/releases/download/v1.1.1/SekhemaHelper.zip",
+      "sha256": "8615f8a73cc59a2314972b81b63f2a3f66a18187340bd6bb0d25ee6f13588c4c",
+      "size": 1442674,
       "sdk_version": 6,
       "imgui_version_num": 19300,
       "min_host_version": 366,
       "changes": [
-        "Your armour, evasion, energy shield, life and the body armour Queen of the Forest are read for every character now. For some characters, or with one of the two weapon sets, the plugin missed some of them and counted them as 0. Sharpened Arrowhead, Iron Manacles, Shattered Shield and Corrosive Concoction then looked harmless or got a wrong weight, and the route could lead through an affliction that takes your main defence.",
-        "The number on Profiles now works for Sharpened Arrowhead, Iron Manacles, Shattered Shield and Corrosive Concoction: it is added to the weight the plugin computes from your defences. Before, it had no effect. If you never changed these numbers, they are 0 and the weight stays as computed.",
-        "Profiles shows the computed weight of these four beside the name, and the tooltip shows the defences it comes from. After a change of character they are shown again once that character has been in a Trial. Worn Sandals says that it weighs 0 while you wear Queen of the Forest.",
-        "If the plugin cannot read one of these values, for example after a game update, it no longer counts it as 0 in silence: Profiles shows \"?\", the mark on the trial map is grey where it would be green, and the log says it once.",
-        "Names on Profiles are no longer cut off in a narrow window: the lists move below each other."
+        "The dashboard names the affliction of each next room and shows what it weighs: the number that counts, with the computed part and your own number together, and a dot in the colour of the mark on the trial map. \"?\" means that the plugin could not read a defence the weight depends on. A room without an affliction has no such line, and a room that is not revealed says so.",
+        "Rest the mouse on a next room in the dashboard to see how its value is made: its type, its reward, its affliction, the rooms behind it on the best way, and the sum that the doors are compared by. The advice itself did not change.",
+        "The rooms in the dashboard are easier to tell apart, and a long name no longer runs into the number beside it.",
+        "Profiles: when a defence could not be read, the tooltip of the affliction shows \"?\" at the sum with your number too, not only at the computed part."
       ],
       "legacy_folders": []
     },
