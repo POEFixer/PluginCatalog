@@ -1,7 +1,7 @@
 {
   "schema": 1,
-  "generated": "2027-01-01T08:02:18Z",
-  "source_commit": "0ae9e3d90fe7ede3f136d82fa685a50c6c55ef3b",
+  "generated": "2027-01-01T09:25:32Z",
+  "source_commit": "64b592f4f69df74f349ec93873059ddfe1090943",
   "plugins": [
     {
       "id": "AmanamuVoidAlert",
@@ -345,19 +345,23 @@
     {
       "id": "SekhemaHelper",
       "name": "Sekhema Helper",
-      "version": "1.0.9",
+      "version": "1.1.0",
       "author": "POEFixer",
       "description": "Trial of the Sekhemas helper: scores every room, recommends the best route to the boss and marks it on the in-game map.",
       "repo": "POEFixer/SekhemaHelper",
-      "tag": "v1.0.9",
-      "url": "https://github.com/POEFixer/SekhemaHelper/releases/download/v1.0.9/SekhemaHelper.zip",
-      "sha256": "e5e3ff20becc74a634074e805cd01057710c1b536adb6e3422e7cf60b5c7d200",
-      "size": 1417917,
+      "tag": "v1.1.0",
+      "url": "https://github.com/POEFixer/SekhemaHelper/releases/download/v1.1.0/SekhemaHelper.zip",
+      "sha256": "ef31d2afac499c12017274c66f9fe9c41863adf9f276fd7d16001ed10e3a2385",
+      "size": 1431045,
       "sdk_version": 6,
       "imgui_version_num": 19300,
       "min_host_version": 366,
       "changes": [
-        "Built with the plugin SDK headers of POEFixer 438. Nothing changes in what the plugin does."
+        "Your armour, evasion, energy shield, life and the body armour Queen of the Forest are read for every character now. For some characters, or with one of the two weapon sets, the plugin missed some of them and counted them as 0. Sharpened Arrowhead, Iron Manacles, Shattered Shield and Corrosive Concoction then looked harmless or got a wrong weight, and the route could lead through an affliction that takes your main defence.",
+        "The number on Profiles now works for Sharpened Arrowhead, Iron Manacles, Shattered Shield and Corrosive Concoction: it is added to the weight the plugin computes from your defences. Before, it had no effect. If you never changed these numbers, they are 0 and the weight stays as computed.",
+        "Profiles shows the computed weight of these four beside the name, and the tooltip shows the defences it comes from. After a change of character they are shown again once that character has been in a Trial. Worn Sandals says that it weighs 0 while you wear Queen of the Forest.",
+        "If the plugin cannot read one of these values, for example after a game update, it no longer counts it as 0 in silence: Profiles shows \"?\", the mark on the trial map is grey where it would be green, and the log says it once.",
+        "Names on Profiles are no longer cut off in a narrow window: the lists move below each other."
       ],
       "legacy_folders": []
     },
